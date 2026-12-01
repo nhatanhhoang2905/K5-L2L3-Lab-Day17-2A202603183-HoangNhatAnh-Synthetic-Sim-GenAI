@@ -19,6 +19,6 @@
 Bộ hiện tại có 25 ảnh và 168 box trong `ai_images/boxes.xml`. Mức đáp ứng kịch bản và các lỗi hình ảnh còn lại được ghi trong `report/ai_images.md`; số ảnh đủ không có nghĩa mọi ảnh đều đạt yêu cầu về nội dung.
 
 ## Nộp
-- [ ] `git push`, mở repo trên GitHub thấy đủ file
+- [x] `git push`, mở repo trên GitHub thấy đủ file
 - [x] Repo **public**, không có token hay thông tin cá nhân
 - [ ] Dán link repo lên LMS trước hạn
